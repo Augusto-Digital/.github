@@ -14,7 +14,7 @@
 
 <br /><br />
 
-<a href="https://augusto.digital/contact-augusto-digital/"><img src="https://raw.githubusercontent.com/Augusto-Digital/.github/main/profile/btn-assessment.png" alt="Get Your AI Assessment" height="56" /></a>
+<a href="https://augusto.digital/start/"><img src="https://raw.githubusercontent.com/Augusto-Digital/.github/main/profile/btn-assessment.png" alt="Get Your AI Assessment" height="56" /></a>
 
 <br /><br />
 
@@ -161,6 +161,6 @@ We're always looking for people who share our values and want to put AI to work 
 
 Put AI to work for your people. It starts with a Rumble, a two-week working session at a fixed price that gives you a prioritized roadmap and a Quick Win ready to build. Small enough to say yes to. Big enough to show you exactly what's possible.
 
-<a href="https://augusto.digital/contact-augusto-digital/"><img src="https://raw.githubusercontent.com/Augusto-Digital/.github/main/profile/btn-rumble.png" alt="Start with a Rumble" height="48" /></a>
+<a href="https://augusto.digital/start/"><img src="https://raw.githubusercontent.com/Augusto-Digital/.github/main/profile/btn-rumble.png" alt="Start with a Rumble" height="48" /></a>
 &nbsp;
 <a href="https://augusto.digital"><img src="https://raw.githubusercontent.com/Augusto-Digital/.github/main/profile/btn-website.png" alt="Visit augusto.digital" height="48" /></a>
